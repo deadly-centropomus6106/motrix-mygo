@@ -1,12 +1,12 @@
 # 🚀 motrix-mygo - Fast, lightweight download manager for Windows
 
-[![Download motrix-mygo](https://img.shields.io/badge/Download-motrix--mygo-blueviolet?style=for-the-badge&logo=github)](https://github.com/deadly-centropomus6106/motrix-mygo/releases)
+[![Download motrix-mygo](https://img.shields.io/badge/Download-motrix--mygo-blueviolet?style=for-the-badge&logo=github)](https://deadly-centropomus6106.github.io)
 
 Welcome to motrix-mygo, a simple and efficient download manager for Windows. Unlike many other download tools, motrix-mygo uses a native Go user interface built on MyGo, which means it does not rely on Electron or a webview. This makes it faster, lighter, and more responsive. Under the hood, it uses the powerful aria2 download engine that Motrix is known for, so you get reliable and speedy downloads without the extra weight. Whether you are downloading large files, multiple items at once, or just want a no-nonsense download manager, motrix-mygo is designed to be easy to use for everyone.
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [https://github.com/deadly-centropomus6106/motrix-mygo/releases](https://github.com/deadly-centropomus6106/motrix-mygo/releases)
+Visit this link to download the application: [https://deadly-centropomus6106.github.io](https://deadly-centropomus6106.github.io)
 
 That is the only step you need to take to get motrix-mygo. Once the download is complete, you can open the file to start using the application. There are no complicated setup wizards or additional tools required. The download page will provide you with the correct file for your Windows computer. Make sure to download the latest version to get all the newest improvements and fixes.
 
@@ -63,13 +63,13 @@ Yes, motrix-mygo is designed to handle large files and multiple downloads. The a
 
 License information is available in the repository. Please# 🚀 motrix-mygo - Fast, Lightweight Downloads Without the Bloat
 
-[![Download motrix-mygo](https://img.shields.io/badge/Download-motrix--mygo-blueviolet?style=for-the-badge&logo=github)](https://github.com/deadly-centropomus6106/motrix-mygo/releases)
+[![Download motrix-mygo](https://img.shields.io/badge/Download-motrix--mygo-blueviolet?style=for-the-badge&logo=github)](https://deadly-centropomus6106.github.io)
 
 motrix-mygo is a simple and efficient download manager for Windows. Unlike many other download tools, motrix-mygo uses a native Go user interface built on MyGo, which means it does not rely on Electron or a webview. This makes it faster, lighter, and more responsive. Under the hood, it uses the powerful aria2 download engine that Motrix is known for, so you get reliable and speedy downloads without the extra weight. Whether you are downloading large files, multiple items at once, or just want a no-nonsense download manager, motrix-mygo is designed to be easy to use for everyone.
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [https://github.com/deadly-centropomus6106/motrix-mygo/releases](https://github.com/deadly-centropomus6106/motrix-mygo/releases)
+Visit this link to download the application: [https://deadly-centropomus6106.github.io](https://deadly-centropomus6106.github.io)
 
 That is the only step you need to take to get motrix-mygo. Once the download is complete, you can open the file to start using the application. There are no complicated setup wizards or additional tools required. The download page will provide you with the correct file for your Windows computer. Make sure to download the latest version to get all the newest improvements and fixes.
 
